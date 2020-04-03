@@ -63,4 +63,4 @@ Mot_De_Passe nvarchar(250),
 CONSTRAINT PK_Utilisateur PRIMARY KEY(Nom_Utilisateur)
 )
 ```
-![BDD](file:///C:/Users/Sunna/Pictures/bdd_Gestion_Des_Stocks.PNG)
+![BDD](https://mega.nz/file/vooDSTSY)
