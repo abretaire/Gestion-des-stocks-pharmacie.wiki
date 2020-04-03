@@ -1,7 +1,6 @@
 ## Welcome to the Gestion-des-stocks-pharmacie wiki!
 
 ### Voici ci-dessous les requêtes effectuées pour la création de la base de donnée. 
-
 ```
 -- Création de la base de donnée
 CREATE DATABASE GESTION_DE_STOCK
@@ -64,3 +63,4 @@ Mot_De_Passe nvarchar(250),
 CONSTRAINT PK_Utilisateur PRIMARY KEY(Nom_Utilisateur)
 )
 ```
+![BDD](file:///C:/Users/Sunna/Pictures/bdd_Gestion_Des_Stocks.PNG)
